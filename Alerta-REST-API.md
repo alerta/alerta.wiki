@@ -2,29 +2,40 @@
 
 The Alerta REST API supports the HTTP methods `GET`, `PUT`, `POST`, and `DELETE` (or `POST` with posted data of `{ _method: delete }`). 
 
-HTTP GET to retreive alert from database:
+### Get an alert
 `GET /alerta/api/v1/alerts/alert/{id}`
 
-## POST /alerta/api/v1/alerts/alert.json
-Submits an alert to the alerta message bus.
+**Input**
 
-Resource URL
-http://monitoring.guprod.gnl/alerta/api/v1/alerts/alert.json
+**Response**
 
-Parameters
+### Get a list of alerts
+`GET /alerta/api/v1/alerts?{}`
 
+### Create an alert
+`POST /alerta/api/v1/alerts/alert.json`
+
+**Input**
+```json
+{ 'insert post data here': True }
+```
+
+**Response**
+```json
 { alert data }
+```
 
-## GET /alerta/api/v1/alerts/alert/{id}
-
-## PUT /alerta/api/v1/alerts/alert/{id}
+### Update an alert
+`PUT /alerta/api/v1/alerts/alert/{id}`
 {modified alert}
 
-## DELETE /alerta/api/v1/alerts/alert/{id}
-## POST /alerta/api/v1/alerts/alert/{id}
+### Delete an alert
+`DELETE /alerta/api/v1/alerts/alert/{id}`
+
+`POST /alerta/api/v1/alerts/alert/{id}`
+```json
 { "_method": "delete" }
+```
 
-## GET /alerta/api/v1/alerts?{}
-
-## Example 1
+### Example 1
 
