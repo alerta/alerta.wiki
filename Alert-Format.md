@@ -9,7 +9,7 @@ Alerts received and sent by Alerta conform to a common alert format. All compone
   <tbody>
     <tr><td>id</td><td>a random UUID that is globally unique</td><td>No</td></tr>
     <tr><td>correlatedEvents</td><td>list of related event names</td><td>Yes</td></tr>
-    <tr><td>createTime</td><td>time alert generated in ISO 8601 format</td><td>No</td></tr>
+    <tr><td>createTime</td><td>UTC date and time alert generated in ISO 8601 format</td><td>No</td></tr>
     <tr><td>environment</td><td>business weight or support tier eg. Production, QA, Development</td><td>No</td></tr>
     <tr><td>event</td><td>event name eg. NodeDown, QUEUE:LENGTH:EXCEEDED, Server-Rebooted</td><td>No</td></tr>
     <tr><td>graphs</td><td>list of URLs to relevant graphs</td><td>Yes</td></tr>
@@ -41,7 +41,7 @@ Alerts received and sent by Alerta conform to a common alert format. All compone
     <tr><td>lastReceiveId</td><td>the last alert id received for this event</td></tr>
     <tr><td>lastReceiveTime</td><td>the last time this alert was received. only different to receiveTime if the alert is a duplicate</td></tr>
     <tr><td>previousSeverity</td><td>the previous severity of the same event for this resource.<br> if no event or correlatedEvent exists in the database for this resource then it will be UNKNOWN</td></tr>
-    <tr><td>receiveTime</td><td>time the alert was received by the Alerta server daemon</td></tr>
+    <tr><td>receiveTime</td><td>UTC date and time the alert was received by the Alerta server daemon</td></tr>
     <tr><td>repeat</td><td>if duplicateCount &gt; 0 then repeat is True</td></tr>
   </tbody>
 </table>
