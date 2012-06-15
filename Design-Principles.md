@@ -1,5 +1,4 @@
-
-## Key Principles
+# Design Principles
 
 ### PUSH not pull
 The alerter *WILL NOT* use a central polling mechanism for alert collection (aka nagios, zabbix). 
