@@ -1,51 +1,16 @@
+# Home
 
-1. alert format
-2. REST API calls (GET, PUT, POST, DELETE)
-3. queues and topics
-4. short-term history (embedded document)
-5. long-term history (elasticsearch)
-6. simple event correlation
-7. complex event correlation (TBC)
-8. other alert inputs/outputs
+Alerta is distributed, scalable, extensible monitoring system that accepts alerts from any source and can forward alerts to any destination.
 
-Alerta monitoring system and console comprises four parts:
-1. alert sources (ie. publishers to the message bus)
-2. alerta / MongoDB back-end and API (ie. persistence and query)
-3. alert destinations (ie. subscribers to the message bus)
-4. alert console and novel visualation methods (eg. widget, treemap, mobile)
+Alerta is written in python and has been open-sourced under the Apache Software Foundation License v2.0.
 
-Alerta accepts events from many sources. Some of these are industry standard formats and protocols, others are bespoke sources developed specifically to interface with Alerta. All use the standard alert format and message bus for sending alerts to the cental alert processer.
-
-Alert sources include:
-1. SNMP traps (v1 and v2)
-2. Syslog (BSD-style and IETF formats)
-3. Nagios check API
-4. Ganglia bespoke integration
-5. Alerta CLI
-6. RESTful API
-7. URL monitor
-8. Amazon EC2 status API
-
-The Alerta server deamon pulls alerts off the "alert" queue, timestamps them, and pu
-
-There are several ways to view and/or query the active and historical alerts database:
-1. Alert console (web based)
-2. Alert treemap (web based)
-3. Alert widgets (TBC)
-4. Alert archive via elasticsearch
-5. Alert query CLI tool (terminal based) uses pymongo Python bindings
-6. Alert RESTful API
-7. Mobile alert status (TBC)
-
-** All the UI's use the RESTful API so we know the API works.
-
-Alerta publishes alerts to a "notification" topic and a "logger" queue. There are several components that listen for alerts on the topic and one specific component that pulls messages off the queue.
-
-1. mailer
-2. IRCbot
-3. logger
-
-Alerts can be easily be forwarded from other element managers or monitoring tools. Proof of concept integrations with tools such as Nagios and HP Operations Manager have been successful.
-** Make scripts & code available in 'examples/integrations' **
-
-
+* [Quick Start](Quick-Start) - get going quickly with an example for EC2 deployment in under 10 minutes
+* [Design Principles](Design-Principles) - overview of why alerta is the way it is
+* [Alert Sources](Alert-Sources) - SNMP, Syslog, Nagios checks, Ganglia metrics, scripts and more
+* [Message Bus](Alert-Message-Bus) - all alerts are published to a shared message bus, that way anything can listen for alerts
+* [Alert Console](Alert-Console) - the 'at-a-glance' web-based GUI for alert visualisation
+* [Simple Event Correlation](Simple-Event-Correlation) - how to get one alert to clear another alert
+* [Alert Format](Alert-Format) - all components must understand the same JSON-encoded alert format
+* [Alerta REST API](Alerta-REST-API) - the RESTful API can be used for submitting, updating and querying for alerts
+* [FAQ](Alerta-FAQ) - ask a question or find an answer
+* [Roadmap](Alerta-Roadmap) - what's missing and what's coming soon
