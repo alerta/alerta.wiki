@@ -37,7 +37,7 @@ Alerts received and sent by Alerta conform to a common alert format. All compone
   <tbody>
     <tr><td>duplicateCount</td><td>a count of the number of times this event has been received for a resource</td></tr>
     <tr><td>expireTime</td><td>calculated by adding the timeout to the receiveTime</td></tr>
-    <tr><td>history</td><td>a list of alert attributes saved at each severity change</td></tr>
+    <tr><td>history</td><td>whenever an alert changes severity then a list of key alert attributes are kept in the history log (see next)</td></tr>
     <tr><td>lastReceiveId</td><td>the last alert id received for this event</td></tr>
     <tr><td>lastReceiveTime</td><td>the last time this alert was received. only different to receiveTime if the alert is a duplicate</td></tr>
     <tr><td>previousSeverity</td><td>the previous severity of the same event for this resource.<br> if no event or correlatedEvent exists in the database for this resource then it will be UNKNOWN</td></tr>
