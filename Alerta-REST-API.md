@@ -82,7 +82,7 @@ Nothing
 ## Create an alert
 `POST /alerta/api/v1/alerts/alert.json`
 
-**Input**
+### Request
 ```json
 {
     "correlatedEvents": [
@@ -141,16 +141,51 @@ Nothing
 }
 ```
 
-### Update an alert
+## Modify an alert
 `PUT /alerta/api/v1/alerts/alert/{id}`
-{modified alert}
 
-### Delete an alert
+### Request
+```json
+{ attribute: 'value' }
+```
+
+### Response
+```json
+{
+    "response": {
+        "localTime": "2012-06-27T17:02:25", 
+        "status": null, 
+        "time": "0.000"
+    }
+}
+```
+
+### Example
+`curl -XPUT http://monitoring.guprod.gnl/alerta/api/v1/alerts/alert/f0130da3-f2d8-4525-9533-5850cfa19a12 -d "{ status: 'INACTIVE' }"`
+
+## Delete an alert
 `DELETE /alerta/api/v1/alerts/alert/{id}`
 
 `POST /alerta/api/v1/alerts/alert/{id}`
+
+### Request
+Only required if `POST` method is used.
+
 ```json
 { "_method": "delete" }
 ```
- 
-### Example 1
+
+### Response
+```json
+{
+    "response": {
+        "status": "failed"
+    }
+}
+```
+/alerta/api/v1/alerts/alert/891a929f-85a1-478b-9d91-a395a9aa81c8
+### Example
+`curl  -XPOST http://monitoring.gudev.gnl/alerta/api/v1/alerts/alert/8ea232ef-3b2d-4e8e-9ec7-e3ae67b4d695 -d`
+```json
+{ "_method": "delete" }
+```
