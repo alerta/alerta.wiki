@@ -183,7 +183,7 @@ Only required if `POST` method is used.
     }
 }
 ```
-/alerta/api/v1/alerts/alert/891a929f-85a1-478b-9d91-a395a9aa81c8
+
 ### Example
 `curl  -XPOST http://monitoring.gudev.gnl/alerta/api/v1/alerts/alert/8ea232ef-3b2d-4e8e-9ec7-e3ae67b4d695 -d`
 ```json
