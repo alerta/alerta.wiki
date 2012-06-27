@@ -30,6 +30,21 @@ Alerts received and sent by Alerta conform to a common alert format. All compone
   </tbody>
 </table>
 
+## Alert severity codes
+
+<table>
+  <thead><th>Severity</th><th>Severity Code</th></thead>
+  <tbody>
+    <tr><td>Critical</td><td>1</td></tr>
+    <tr><td>Major</td><td>2</td></tr>
+    <tr><td>Minor</td><td>3</td></tr>
+    <tr><td>Warning</td><td>4</td></tr>
+    <tr><td>Normal</td><td>5</td></tr>
+    <tr><td>Inform</td><td>6</td></tr>
+    <tr><td>Debug</td><td>7</td></tr>
+  </tbody>
+</table>
+
 ## Alert attributes added by Alerta server daemon
 
 <table>
@@ -54,7 +69,7 @@ Alerts received and sent by Alerta conform to a common alert format. All compone
   </tbody>
 </table>
 
-### Example Alert
+## Example Alert
 
 ```json
 {
