@@ -4,6 +4,10 @@ The Alerta REST API is how the alert console interfaces with the alert database.
 
 **NOTE: Currently there is no authentication. Web server basic authentication can be used if required.**
 
+## JSONP Callbacks
+
+All requests support a `callback` parameter so that responses can be output in JSONP format.
+
 ## Get an alert
 `GET /alerta/api/v1/alerts/alert/{id}`
 
@@ -33,7 +37,7 @@ Nothing
 `curl 'http://monitoring.guprod.gnl/alerta/api/v1/alerts/alert/9350eee8-7649-43b0-ae02-d69ffeadec31' | python -mjson.tool`
 
 ## Get a list of alerts
-`GET /alerta/api/v1/alerts?{}`
+`GET /alerta/api/v1/alerts?{query}{sort-by=field}{hide-alert-details=true}`
 
 ### Request
 ```json
@@ -77,7 +81,7 @@ Nothing
 
 ### Example
 
-`curl 'http://monitoring.guprod.gnl/alerta/api/v1/alerts?environment=PROD'`
+`curl 'http://monitoring.guprod.gnl/alerta/api/v1/alerts?environment=PROD&group=OS&group=Puppet'`
 
 ## Create an alert
 `POST /alerta/api/v1/alerts/alert.json`
@@ -185,7 +189,4 @@ Only required if `POST` method is used.
 ```
 
 ### Example
-`curl  -XPOST http://monitoring.gudev.gnl/alerta/api/v1/alerts/alert/8ea232ef-3b2d-4e8e-9ec7-e3ae67b4d695 -d`
-```json
-{ "_method": "delete" }
-```
+`curl  -XDELETE http://monitoring.gudev.gnl/alerta/api/v1/alerts/alert/8ea232ef-3b2d-4e8e-9ec7-e3ae67b4d695`
