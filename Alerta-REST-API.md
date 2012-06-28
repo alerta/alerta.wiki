@@ -161,7 +161,7 @@ Nothing
 ```
 
 ### Example
-`curl -XPUT http://monitoring.guprod.gnl/alerta/api/v1/alerts/alert/f0130da3-f2d8-4525-9533-5850cfa19a12 -d "{ status: 'INACTIVE' }"`
+`curl -XPUT http://monitoring.guprod.gnl/alerta/api/v1/alerts/alert/f0130da3-f2d8-4525-9533-5850cfa19a12 -d '{ "status": "INACTIVE" }'`
 
 ## Delete an alert
 `DELETE /alerta/api/v1/alerts/alert/{id}`
