@@ -11,7 +11,7 @@ Alerts received and sent by Alerta conform to a common alert format. All compone
     <tr><td>correlatedEvents</td><td>list of related event names</td><td>Yes</td></tr>
     <tr><td>createTime</td><td>UTC date and time the alert was generated in ISO 8601 format</td><td>No</td></tr>
     <tr><td>environment</td><td>business weight or support tier eg. Production, QA, Development</td><td>No</td></tr>
-    <tr><td>event</td><td>event name eg. NodeDown, QUEUE:LENGTH:EXCEEDED, Server-Rebooted</td><td>No</td></tr>
+    <tr><td>event</td><td>event name eg. NodeDown, QUEUE:LENGTH:EXCEEDED, AppStatus</td><td>No</td></tr>
     <tr><td>graphs</td><td>list of URLs to relevant graphs</td><td>Yes</td></tr>
     <tr><td>group</td><td>event group</td><td>No</td></tr>
     <tr><td>moreInfo</td><td>a URL to a run book, wiki or ticketing system</td><td>Yes</td></tr>
@@ -19,7 +19,7 @@ Alerts received and sent by Alerta conform to a common alert format. All compone
     <tr><td>resource</td><td>the resource under alarm, deliberately not host-centric</td><td>No</td></tr>
     <tr><td>service</td><td>name of effected service</td><td>No</td></tr>
     <tr><td>severity</td><td>one of Critical, Major, Minor, Warning, Normal, Inform, Debug</td><td>No</td></tr>
-    <tr><td>severityCode</td><td>severity mapping value based on RFC 5674 (Ref [1])</td><td>No</td></tr>
+    <tr><td>severityCode</td><td>severity mapping value from 1-7 based on RFC 5674 (Ref [1])</td><td>No</td></tr>
     <tr><td>summary</td><td>shortened text suitable for a pager, email subject or SMS message</td><td>No</td></tr>
     <tr><td>tags</td><td>list of tags in any format eg. london, location=london, datacentre:location=london</td><td>Yes</td></tr>
     <tr><td>text</td><td>free text</td><td>No</td></tr>
@@ -57,7 +57,7 @@ Alerts received and sent by Alerta conform to a common alert format. All compone
     <tr><td>lastReceiveTime</td><td>the last time this alert was received. only different to receiveTime if the alert is a duplicate</td></tr>
     <tr><td>previousSeverity</td><td>the previous severity of the same event for this resource.<br> if no event or correlatedEvent exists in the database for this resource then it will be UNKNOWN</td></tr>
     <tr><td>receiveTime</td><td>UTC date and time the alert was received by the Alerta server daemon</td></tr>
-    <tr><td>repeat</td><td>if duplicateCount &gt; 0 then repeat is True</td></tr>
+    <tr><td>repeat</td><td>if duplicateCount is 0 or the alert status has changed then repeat is False, otherwise it is True</td></tr>
   </tbody>
 </table>
 
@@ -65,7 +65,7 @@ Alerts received and sent by Alerta conform to a common alert format. All compone
 
 <table>
   <tbody>
-    <tr><td>event</td><td>createTime</td><td>id</td><td>receiveTime</td><td>severity</td><td>severityCode</td><td>text</td><td>value</td></tr>
+    <tr><td>createTime</td><td>event</td><td>id</td><td>receiveTime</td><td>severity</td><td>severityCode</td><td>text</td><td>value</td></tr>
   </tbody>
 </table>
 
