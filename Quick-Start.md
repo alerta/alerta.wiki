@@ -1,6 +1,6 @@
 # Quick Start
 
-
+**NOTE: THIS WILL BE REPLACED WITH A VAGRANT BOX**
 
 ## Example EC2 Deployment
 
