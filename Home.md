@@ -4,7 +4,6 @@ Alerta is distributed, scalable, extensible monitoring system that accepts alert
 
 Alerta is written in python and has been open-sourced under the Apache Software Foundation License v2.0.
 
-* [Quick Start](wiki/Quick-Start) - get going quickly with an example for EC2 deployment in under 10 minutes
 * [Design Principles](wiki/Design-Principles) - overview of why alerta is the way it is
 * [Alert Sources](wiki/Alert-Sources) - SNMP, Syslog, Nagios checks, Ganglia metrics, scripts and more
 * [Message Bus](wiki/Alert-Message-Bus) - all alerts are published to a shared message bus, that way anything can listen for alerts
