@@ -9,7 +9,7 @@ Alerts received and sent by Alerta conform to a common alert format. All compone
   <tbody>
     <tr><td><code>id</code></td><td>a random UUID that is globally unique</td><td>No</td></tr>
     <tr><td><code>correlatedEvents</code></td><td>list of related event names</td><td>Yes</td></tr>
-    <tr><td><code>createTime</code></td><td>UTC date and time the alert was generated in ISO 8601 format</td><td>No</td></tr>
+    <tr><td><code>createTime</code></td><td>UTC date and time the alert was generated in <a href='http://en.wikipedia.org/wiki/ISO_8601'>ISO 8601</a> format</td><td>No</td></tr>
     <tr><td><code>environment</td><td>list of effected environments based on business weight or support tier eg. Production, QA, Development</td><td>No</td></tr>
     <tr><td><code>event</td><td>event name eg. NodeDown, QUEUE:LENGTH:EXCEEDED, AppStatus</td><td>No</td></tr>
     <tr><td><code>graphs</td><td>list of URLs to relevant graphs</td><td>Yes</td></tr>
