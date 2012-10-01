@@ -51,7 +51,7 @@ Alerts received and sent by Alerta conform to a common alert format. All compone
     <tr><td><code>history</code></td><td>whenever an alert changes severity then a list of key alert attributes are kept in the history log<br><table><tr><td><code>createTime</code></td></tr><tr><td><code>event</code></td></tr><tr><td><code>id</code></td></tr><tr><td><code>receiveTime</code></td></tr><tr><td><code>severity</code></td></tr><tr><td><code>severityCode</code></td></tr><tr><td><code>text</code></td></tr><tr><td><code>value</code></td></tr></table></td></tr>
     <tr><td><code>lastReceiveId</code></td><td>the last alert id received for this event</td></tr>
     <tr><td><code>lastReceiveTime</code></td><td>the last time this alert was received. only different to receiveTime if the alert is a duplicate</td></tr>
-    <tr><td><code>previousSeverity</code></td><td>the previous severity of the same event for this resource.<br> if no event or correlatedEvent exists in the database for this resource then it will be UNKNOWN</td></tr>
+    <tr><td><code>previousSeverity</code></td><td>the previous severity of the same event for this resource.<br> if no event or correlatedEvent exists in the database for this resource then it will be <code>UNKNOWN</code></td></tr>
     <tr><td><code>receiveTime</code></td><td>UTC date and time the alert was received by the Alerta server daemon</td></tr>
     <tr><td><code>repeat</code></td><td>if duplicateCount is 0 or the alert status has changed then repeat is False, otherwise it is True</td></tr>
   </tbody>
