@@ -6,7 +6,7 @@ Alerta publishes non-repeat alerts to a "notification" topic and a "logger" queu
 1. mailer
 2. IRCbot
 
-# Queue Listener
+## Queue Listener
 1. logger to elasticsearch
 
 Alerts can be easily be forwarded from other element managers or monitoring tools. Proof of concept integrations with tools such as Nagios and HP Operations Manager have been successful.
