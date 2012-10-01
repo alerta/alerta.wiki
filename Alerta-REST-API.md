@@ -160,9 +160,9 @@ Nothing
 ```json
 {
     "response": {
-        "localTime": "2012-06-27T17:02:25", 
-        "status": null, 
-        "time": "0.000"
+        "localTime": "2012-10-01T17:21:52", 
+        "status": "ok", 
+        "time": "0.007"
     }
 }
 ```
