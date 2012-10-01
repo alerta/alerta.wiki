@@ -37,7 +37,7 @@ Nothing
 `curl 'http://monitoring.guprod.gnl/alerta/api/v1/alerts/alert/9350eee8-7649-43b0-ae02-d69ffeadec31' | python -mjson.tool`
 
 ## Get a list of alerts
-`GET /alerta/api/v1/alerts?{query}{sort-by=field}{hide-alert-details=true}`
+`GET /alerta/api/v1/alerts?{query}{hide-alert-details=true}{hide-alert-repeats=true}{hide-alert-history=true}{limit=#}{from-date=isoformat}{sort-by=field}`
 
 ### Request
 ```json
@@ -48,8 +48,7 @@ Nothing
 ```json
 {
     "response": {
-        "alerts": [
-            {
+        "alerts": {
                 "alertDetails": [
                     {
                        "id": "ffeab578-37c9-4023-970d-491dbb7c469b", 
@@ -60,21 +59,25 @@ Nothing
                         ...
                     }
                 ], 
-                "severityCounts": {
-                    "critical": 0, 
-                    "debug": 0, 
-                    "inform": 0, 
-                    "major": 1, 
-                    "minor": 0, 
-                    "normal": 1, 
-                    "warning": 0
-                }
+            "severityCounts": {
+                "critical": 1, 
+                "debug": 0, 
+                "inform": 0, 
+                "major": 1, 
+                "minor": 5, 
+                "normal": 6403, 
+                "warning": 9
+            }, 
+            "statusCounts": {
+                "ack": 34, 
+                "closed": 5064, 
+                "open": 16
             }
-        ], 
-        "localTime": "2012-06-27T15:34:27", 
+        }, 
+        "localTime": "2012-10-01T17:17:16", 
         "status": "ok", 
-        "time": "0.016", 
-        "total": 2
+        "time": "0.457", 
+        "total": 6520
     }
 }
 ```
