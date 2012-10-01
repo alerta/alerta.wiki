@@ -61,58 +61,40 @@ Alerts received and sent by Alerta conform to a common alert format. All compone
 
 ```json
 {
-	"_id" : "596ce043-2fae-4fda-b72b-797648e66ba8",
-	"correlatedEvents" : [
-		"HttpConnectionError",
-		"HttpServerError",
-		"HttpClientError",
-		"HttpRedirection",
-		"HttpContentError",
-		"HttpResponseSlow",
-		"HttpResponseOK"
-	],
-	"createTime" : ISODate("2012-06-07T15:57:41.914Z"),
-	"duplicateCount" : 1035,
-	"environment" : "PROD",
-	"event" : "HttpResponseOK",
-	"expireTime" : ISODate("2012-06-15T15:26:38.390Z"),
-	"graphs" : [
-		"http://graph-server/"
-	],
-	"group" : "Web",
-	"history" : [
-		{
-			"event" : "HttpResponseOK",
-			"value" : "OK (200)",
-			"severity" : "NORMAL",
-			"id" : "596ce043-2fae-4fda-b72b-797648e66ba8",
-			"text" : "HTTP server responded with status code 200 in 148ms",
-			"createTime" : ISODate("2012-06-07T15:57:41.914Z"),
-			"severityCode" : 5,
-			"receiveTime" : ISODate("2012-06-07T15:57:42.232Z")
-		}
-	],
-	"lastReceiveId" : "161e0ee6-7b7e-4d32-8461-d29f9f4082b7",
-	"lastReceiveTime" : ISODate("2012-06-08T09:21:56.763Z"),
-	"moreInfo" : "http://ganglia.gutc.gnl/ganglia-TEST-SharedSvcs/?c=gufed_dev&h=tstgufed01",
-	"origin" : "alert-urlmon/devmonsvr01",
-	"previousSeverity" : "UNKNOWN",
-	"receiveTime" : ISODate("2012-06-07T15:57:42.232Z"),
-	"repeat" : true,
-	"resource" : "prod.website.network-front",
-	"service" : "Website",
-	"severity" : "NORMAL",
-	"severityCode" : 5,
-	"summary" : "PROD - NORMAL HttpResponseOK is OK (200) on R2 network-front",
-	"tags" : [
-		"location:eu-west-1a",
-		"cluster:mobile-aggregator_eu-west-1"
-	],
-	"text" : "HTTP server responded with status code 200 in 566ms",
-	"thresholdInfo" : "http://www.guardian.co.uk/ : RT > 2000 RT > 5000 x 2",
-	"timeout" : 7200,
-	"type" : "serviceAlert",
-	"value" : "OK (200)"
+    "origin": "alert-urlmon/devmonsvr01", 
+    "group": "Web", 
+    "severity": "NORMAL", 
+    "service": [
+        "R2"
+    ], 
+    "tags": [
+        "location:eu-west-1a", 
+        "cluster:guweb"
+    ], 
+    "text": "HTTP server responded with status code 200 in 566ms", 
+    "createTime": "2012-10-01T15:01:54.016Z", 
+    "value": "OK (200)", 
+    "event": "HttpResponseOK", 
+    "environment": [
+        "PROD", 
+        "INFRA"
+    ], 
+    "severityCode": 5, 
+    "timeout": 86400, 
+    "resource": "http://www.guardian.co.uk", 
+    "correlatedEvents": [
+        "HttpConnectionError", 
+        "HttpServerError", 
+        "HttpClientError", 
+        "HttpRedirectionError", 
+        "HttpContentError", 
+        "HttpResponseSlow", 
+        "HttpResponseOK"
+    ], 
+    "summary": "PROD,INFRA - NORMAL HttpResponseOK is OK (200) on R2 http://www.guardian.co.uk",
+    "thresholdInfo" : "http://www.guardian.co.uk/ : RT > 2000 RT > 5000 x 2",
+    "type": "serviceAlert", 
+    "id": "081bf132-481d-4b37-8459-5fe87dd8dee0"
 }
 ```
 
