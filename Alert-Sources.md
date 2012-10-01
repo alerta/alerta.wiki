@@ -11,4 +11,4 @@ Alert sources include:
 5. Alerta CLI
 6. RESTful API
 7. URL monitor
-8. Amazon EC2 status API
+8. Amazon EC2 status API (TBC)
