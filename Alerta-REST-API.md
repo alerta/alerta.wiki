@@ -21,13 +21,60 @@ Nothing
 {
     "response": {
         "alert": {
-            "id": "9350eee8-7649-43b0-ae02-d69ffeadec31",
-            ...
+            "createTime": "2012-10-03T21:49:17.000Z", 
+            "duplicateCount": 4, 
+            "environment": [
+                "REL", 
+                "QA"
+            ], 
+            "event": "HostAvail", 
+            "expireTime": "2012-10-04T21:54:40.051Z", 
+            "group": "Network", 
+            "history": [
+                {
+                    "createTime": "2012-10-03T21:49:17.000Z", 
+                    "event": "HostAvail1", 
+                    "id": "2a85caa4-1a24-4f1b-acc8-d7de48c8006f", 
+                    "receiveTime": "2012-10-03T21:54:07.300Z", 
+                    "severity": "MAJOR", 
+                    "severityCode": 2, 
+                    "text": "Host is not responding to ping", 
+                    "value": "Down"
+                }, 
+                {
+                    "status": "OPEN", 
+                    "updateTime": "2012-10-03T21:54:07.309Z"
+                }
+            ], 
+            "id": "2a85caa4-1a24-4f1b-acc8-d7de48c8006f", 
+            "lastReceiveId": "f092f927-b264-4105-96ab-993aae58c547", 
+            "lastReceiveTime": "2012-10-03T21:54:40.067Z", 
+            "origin": "alert-api/devmonsvr01", 
+            "previousSeverity": "UNKNOWN", 
+            "receiveTime": "2012-10-03T21:54:07.300Z", 
+            "repeat": true, 
+            "resource": "host5", 
+            "service": [
+                "SharedSvcs"
+            ], 
+            "severity": "MAJOR", 
+            "severityCode": 2, 
+            "status": "OPEN", 
+            "summary": "REL,QA - MAJOR HostAvail1 is Down on SharedSvcs host5", 
+            "tags": [
+                "location=London", 
+                "region=EU"
+            ], 
+            "text": "Host is not responding to ping", 
+            "timeout": 86400, 
+            "type": "exceptionAlert", 
+            "value": "Down"
         }, 
-        "localTime": "2012-06-27T15:11:38", 
+        "localTime": "2012-10-03T23:05:04", 
         "status": "ok", 
-        "time": "0.000", 
-        "total": 1
+        "time": "0.010", 
+        "total": 1, 
+        "warning": "This is the development server. For testing purposes only."
     }
 }
 ```
