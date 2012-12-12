@@ -8,7 +8,7 @@ Alert sources include:
 2. Syslog (BSD-style and IETF formats)
 3. Nagios check API
 4. Ganglia bespoke integration
-5. Alerta CLI
+5. command-line tool for scripts
 6. RESTful API
 7. URL monitor
-8. Amazon EC2 status API (TBC)
+8. Amazon EC2 instance status
