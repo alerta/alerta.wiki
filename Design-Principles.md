@@ -13,7 +13,7 @@ Low admin overhead can be achieved by designing the presentation layer so that i
 
 ### Alert status, timeouts & repeats
 
-All alerts should have a corresponding `Clear` or `Normal` state so that non-normal alerts can be automatically cleared down by the system. An alert is uniquely identified by the combination of the resource and event name. A resource can be anything.
+All alerts should have a corresponding `Clear` or `Normal` state so that non-normal alerts can be automatically cleared down by the system. An alert is uniquely identified by the combination of the environment, resource and event name. A resource can be anything.
   
 Where an alert cannot send a corresponding clear an alert timeout can be defined or a default timeout will be applied.  
 
