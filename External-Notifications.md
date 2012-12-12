@@ -3,8 +3,9 @@
 Alerta publishes non-repeat alerts to a "notification" topic and a "logger" queue. There are several components that listen for alerts on the topic and one specific component that pulls messages off the queue.
 
 ### Topic Listeners
-1. mailer
-2. IRCbot
+1. mailer - distribution list emails only
+2. IRCbot - IRC channel #alerts
+3. notify - targeted email and SMS notification
 
 ### Queue Listener
 1. logger to elasticsearch
