@@ -8,7 +8,7 @@ $ sudo yum install gcc python-devel
 
 ## RedHat & CentOS
 
-```
+```bash
 $ git clone git://github.com/guardian/alerta.git
 $ yum install python-setuptools
 $ sudo python setup.py install
