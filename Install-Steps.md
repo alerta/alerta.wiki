@@ -2,7 +2,7 @@
 
 pymongo >= 2.4.2
 
-```
+```bash
 $ sudo yum install gcc python-devel
 ```
 
