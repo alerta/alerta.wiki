@@ -95,7 +95,10 @@
 <table>
   <thead><th>Option</th><th>Description</th><th>Default</th></thead>
   <tbody>
-    <tr><td><code>xxxxx</code></td><td>desc</td><td><code>False</code></td></tr>
+    <tr><td><code>smtp_host</code></td><td>desc</td><td><code>smtp</code></td></tr>
+    <tr><td><code>smtp_port</code></td><td>desc</td><td><code>25</code></td></tr>
+    <tr><td><code>mail_user</code></td><td>desc</td><td><code>alerta@guardian.co.uk</code></td></tr>
+    <tr><td><code>mail_list</code></td><td>desc</td><td><code>websys@guardian.co.uk</code></td></tr>
   </tbody>
 </table>
 
@@ -103,15 +106,19 @@
 <table>
   <thead><th>Option</th><th>Description</th><th>Default</th></thead>
   <tbody>
-    <tr><td><code>xxxxx</code></td><td>desc</td><td><code>False</code></td></tr>
+    <tr><td><code>irc_host</code></td><td>desc</td><td><code>irc.gudev.gnl</code></td></tr>
+    <tr><td><code>irc_port</code></td><td>desc</td><td><code>6667</code></td></tr>
+    <tr><td><code>irc_channel</code></td><td>desc</td><td><code>#alerts</code></td></tr>
+    <tr><td><code>irc_user</code></td><td>desc</td><td><code>alerta</code></td></tr>
   </tbody>
 </table>
 
-### Ganglia Configuration File Options 
+### Ganglia API Configuration File Options 
 <table>
   <thead><th>Option</th><th>Description</th><th>Default</th></thead>
   <tbody>
-    <tr><td><code>xxxxx</code></td><td>desc</td><td><code>False</code></td></tr>
+    <tr><td><code>ganglia_host</code></td><td>desc</td><td><code>ganglia</code></td></tr>
+    <tr><td><code>ganglia_port</code></td><td>desc</td><td><code>8080</code></td></tr>
   </tbody>
 </table>
 
@@ -119,7 +126,9 @@
 <table>
   <thead><th>Option</th><th>Description</th><th>Default</th></thead>
   <tbody>
-    <tr><td><code>xxxxx</code></td><td>desc</td><td><code>False</code></td></tr>
+    <tr><td><code>es_host</code></td><td>desc</td><td><code>localhost</code></td></tr>
+    <tr><td><code>es_port</code></td><td>desc</td><td><code>9200</code></td></tr>
+    <tr><td><code>es_index</code></td><td>desc</td><td><code>alerta-%Y.%m.%d</code></td></tr>
   </tbody>
 </table>
 
@@ -127,7 +136,10 @@
 <table>
   <thead><th>Option</th><th>Description</th><th>Default</th></thead>
   <tbody>
-    <tr><td><code>xxxxx</code></td><td>desc</td><td><code>False</code></td></tr>
+    <tr><td><code>aql_endpoint</code></td><td>desc</td><td><code>http://gw.aql.com/sms/sms_gw.php</code></td></tr>
+    <tr><td><code>aql_username</code></td><td>desc</td><td><code>null</code></td></tr>
+    <tr><td><code>aql_password</code></td><td>desc</td><td><code>null</code></td></tr>
+    <tr><td><code>notify_wait</code></td><td>Number of seconds to wait for possible NORMAL alert before paging</td><td><code>300</code></td></tr>
   </tbody>
 </table>
 
@@ -136,6 +148,8 @@
   <thead><th>Option</th><th>Description</th><th>Default</th></thead>
   <tbody>
     <tr><td><code>dynect_customer</code></td><td>Dynect customer name</td><td><code>theguardian</code></td></tr>
+    <tr><td><code>dynect_username</code></td><td>Dynect username</td><td><code>null</code></td></tr>
+    <tr><td><code>dynect_password</code></td><td>Dynect account password</td><td><code>null</code></td></tr>
   </tbody>
 </table>
 
