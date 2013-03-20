@@ -1,5 +1,4 @@
-## Common Command-line Options
-
+### Common Command-line Options
 <table>
   <thead><th>Option</th><th>Description</th><th>Default</th></thead>
   <tbody>
@@ -17,7 +16,7 @@
   </tbody>
 </table>
 
-## System Configuration File Options
+### System Configuration File Options
 <table>
   <thead><th>Option</th><th>Description</th><th>Default</th></thead>
   <tbody>
@@ -25,14 +24,23 @@
     <tr><td><code>api_host</code></td><td>API server hostname</td><td><code>localhost</code></td></tr>
     <tr><td><code>api_port</code></td><td>API server port</td><td><code>8000</code></td></tr>
     <tr><td><code>api_endpoint</code></td><td>API endpoint path</td><td><code>/alerta/api/v2</code></td></tr>
-    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
-    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
-    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
-    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
-    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
-    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
-    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
-    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>dashboard_dir</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>http_proxy</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>https_proxy</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>server_threads</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>alert_timeout</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>yaml_config</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>parser_dir</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>loop_every</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>token_limit</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>token_rate</code></td><td>desc</td><td>def</td></tr>
+  </tbody>
+</table>
+
+### Mongo Configuration File Options 
+<table>
+  <thead><th>Option</th><th>Description</th><th>Default</th></thead>
+  <tbody>
     <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
     <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
   </tbody>
