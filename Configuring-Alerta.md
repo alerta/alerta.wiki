@@ -1,4 +1,3 @@
-
 ## Common Command-line Options
 
 <table>
@@ -23,9 +22,9 @@
   <thead><th>Option</th><th>Description</th><th>Default</th></thead>
   <tbody>
     <tr><td><code>timezone</code></td><td>Timezone used for presenting dates/times</td><td>Europe/London</td></tr>
-    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
-    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
-    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>api_host</code></td><td>API server hostname</td><td><code>localhost</code></td></tr>
+    <tr><td><code>api_port</code></td><td>API server port</td><td><code>8000</code></td></tr>
+    <tr><td><code>api_endpoint</code></td><td>API endpoint path</td><td><code>/alerta/api/v2</code></td></tr>
     <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
     <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
     <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
