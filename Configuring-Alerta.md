@@ -41,17 +41,10 @@
 <table>
   <thead><th>Option</th><th>Description</th><th>Default</th></thead>
   <tbody>
-    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
-    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
-  </tbody>
-</table>
-
-### STOMP Configuration File Options 
-<table>
-  <thead><th>Option</th><th>Description</th><th>Default</th></thead>
-  <tbody>
-    <tr><td><code>stomp_host</code></td><td>desc</td><td>def</td></tr>
-    <tr><td><code>stomp_port</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>mongo_host</code></td><td>Mongo server hostname</td><td><code>localhost</code></td></tr>
+    <tr><td><code>mongo_port</code></td><td>Mongo server port</td><td><code>27017</code></td></tr>
+    <tr><td><code>mongo_db</code></td><td>Mongo database</td><td><code>monitoring</code></td></tr>
+    <tr><td><code>mongo_collection</code></td><td>Mongo collection</td><td><code>alerts</code></td></tr>
   </tbody>
 </table>
 
