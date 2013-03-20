@@ -128,7 +128,7 @@
 <table>
   <thead><th>Option</th><th>Description</th><th>Default</th></thead>
   <tbody>
-    <tr><td><code>xxxxx</code></td><td>desc</td><td><code>False</code></td></tr>
+    <tr><td><code>dynect_customer</code></td><td>Dynect customer name</td><td><code>theguardian</code></td></tr>
   </tbody>
 </table>
 
@@ -136,8 +136,8 @@
 <table>
   <thead><th>Option</th><th>Description</th><th>Default</th></thead>
   <tbody>
-    <tr><td><code>fog_file</code></td><td>desc</td><td><code>/etc/fog/alerta.conf</code></td></tr>
-    <tr><td><code>ec2_regions</code></td><td>desc</td><td><code>'eu-west-1', 'us-east-1'</code></td></tr>
+    <tr><td><code>fog_file</code></td><td>AWS credentials in FOG format</td><td><code>/etc/fog/alerta.conf</code></td></tr>
+    <tr><td><code>ec2_regions</code></td><td>EC2 regions</td><td><code>'eu-west-1', 'us-east-1'</code></td></tr>
   </tbody>
 </table>
 
@@ -145,6 +145,6 @@
 <table>
   <thead><th>Option</th><th>Description</th><th>Default</th></thead>
   <tbody>
-    <tr><td><code>xxxxx</code></td><td>desc</td><td><code>False</code></td></tr>
+    <tr><td><code>nagios_plugins</code></td><td>Nagios plug-in directory</td><td><code>/usr/lib64/nagios/plugins</code></td></tr>
   </tbody>
 </table>
