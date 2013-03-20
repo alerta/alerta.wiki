@@ -45,3 +45,113 @@
     <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
   </tbody>
 </table>
+
+### STOMP Configuration File Options 
+<table>
+  <thead><th>Option</th><th>Description</th><th>Default</th></thead>
+  <tbody>
+    <tr><td><code>stomp_host</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>stomp_port</code></td><td>desc</td><td>def</td></tr>
+  </tbody>
+</table>
+
+### STOMP Configuration File Options 
+<table>
+  <thead><th>Option</th><th>Description</th><th>Default</th></thead>
+  <tbody>
+    <tr><td><code>stomp_host</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>stomp_port</code></td><td>desc</td><td>def</td></tr>
+  </tbody>
+</table>
+
+### Queue Configuration File Options 
+<table>
+  <thead><th>Option</th><th>Description</th><th>Default</th></thead>
+  <tbody>
+    <tr><td><code>inbound_queue</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>outbound_queue</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>outbound_topic</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>forward_duplicate</code></td><td>desc</td><td><code>False</code></td></tr>
+  </tbody>
+</table>
+
+### RabbitMQ Configuration File Options 
+<table>
+  <thead><th>Option</th><th>Description</th><th>Default</th></thead>
+  <tbody>
+    <tr><td><code>xxxxx</code></td><td>desc</td><td><code>False</code></td></tr>
+  </tbody>
+</table>
+
+### Syslog Configuration File Options 
+<table>
+  <thead><th>Option</th><th>Description</th><th>Default</th></thead>
+  <tbody>
+    <tr><td><code>xxxxx</code></td><td>desc</td><td><code>False</code></td></tr>
+  </tbody>
+</table>
+
+### Mail Configuration File Options 
+<table>
+  <thead><th>Option</th><th>Description</th><th>Default</th></thead>
+  <tbody>
+    <tr><td><code>xxxxx</code></td><td>desc</td><td><code>False</code></td></tr>
+  </tbody>
+</table>
+
+### IRC Configuration File Options 
+<table>
+  <thead><th>Option</th><th>Description</th><th>Default</th></thead>
+  <tbody>
+    <tr><td><code>xxxxx</code></td><td>desc</td><td><code>False</code></td></tr>
+  </tbody>
+</table>
+
+### Ganglia Configuration File Options 
+<table>
+  <thead><th>Option</th><th>Description</th><th>Default</th></thead>
+  <tbody>
+    <tr><td><code>xxxxx</code></td><td>desc</td><td><code>False</code></td></tr>
+  </tbody>
+</table>
+
+### elasticsearch Configuration File Options 
+<table>
+  <thead><th>Option</th><th>Description</th><th>Default</th></thead>
+  <tbody>
+    <tr><td><code>xxxxx</code></td><td>desc</td><td><code>False</code></td></tr>
+  </tbody>
+</table>
+
+### SMS Configuration File Options 
+<table>
+  <thead><th>Option</th><th>Description</th><th>Default</th></thead>
+  <tbody>
+    <tr><td><code>xxxxx</code></td><td>desc</td><td><code>False</code></td></tr>
+  </tbody>
+</table>
+
+### Dynect Configuration File Options 
+<table>
+  <thead><th>Option</th><th>Description</th><th>Default</th></thead>
+  <tbody>
+    <tr><td><code>xxxxx</code></td><td>desc</td><td><code>False</code></td></tr>
+  </tbody>
+</table>
+
+### AWS/EC2 Configuration File Options 
+<table>
+  <thead><th>Option</th><th>Description</th><th>Default</th></thead>
+  <tbody>
+    <tr><td><code>fog_file</code></td><td>desc</td><td><code>/etc/fog/alerta.conf</code></td></tr>
+    <tr><td><code>ec2_regions</code></td><td>desc</td><td><code>'eu-west-1', 'us-east-1'</code></td></tr>
+  </tbody>
+</table>
+
+### Nagios Configuration File Options 
+<table>
+  <thead><th>Option</th><th>Description</th><th>Default</th></thead>
+  <tbody>
+    <tr><td><code>xxxxx</code></td><td>desc</td><td><code>False</code></td></tr>
+  </tbody>
+</table>
