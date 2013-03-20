@@ -1,0 +1,40 @@
+
+## Common Command-line Options
+
+<table>
+  <thead><th>Option</th><th>Description</th><th>Default</th></thead>
+  <tbody>
+    <tr><td><code>--config</code></td><td>Global configuration file</td><td>/etc/alerta/alerta.conf</td></tr>
+    <tr><td><code>--version</code></td><td>Show version</td><td>unknown</td></tr>
+    <tr><td><code>--debug</code></td><td></td><td></td></tr>
+    <tr><td><code>--verbose</code></td><td></td><td></td></tr>
+    <tr><td><code>--log-dir</code></td><td></td><td></td></tr>
+    <tr><td><code>--log-file</code></td><td></td><td></td></tr>
+    <tr><td><code>--pid-dir</code></td><td></td><td></td></tr>
+    <tr><td><code>--use-syslog</code></td><td></td><td></td></tr>
+    <tr><td><code>--use-stderr</code></td><td></td><td></td></tr>
+    <tr><td><code>--foreground</code></td><td></td><td></td></tr>
+    <tr><td><code>--show-settings</code></td><td></td><td></td></tr>
+  </tbody>
+</table>
+
+## System Configuration File Options
+<table>
+  <thead><th>Option</th><th>Description</th><th>Default</th></thead>
+  <tbody>
+    <tr><td><code>timezone</code></td><td>Timezone used for presenting dates/times</td><td>Europe/London</td></tr>
+    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
+    <tr><td><code>option</code></td><td>desc</td><td>def</td></tr>
+  </tbody>
+</table>
