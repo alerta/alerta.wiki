@@ -68,11 +68,16 @@
   </tbody>
 </table>
 
-### RabbitMQ Configuration File Options 
+### RabbitMQ Configuration File Options (RESERVED FOR FUTURE USE - SEE STOMP INSTEAD)
 <table>
   <thead><th>Option</th><th>Description</th><th>Default</th></thead>
   <tbody>
-    <tr><td><code>xxxxx</code></td><td>desc</td><td><code>False</code></td></tr>
+    <tr><td><code>rabbit_host</code></td><td>desc</td><td><code>localhost</code></td></tr>
+    <tr><td><code>rabbit_port</code></td><td>desc</td><td><code>5672</code></td></tr>
+    <tr><td><code>rabbit_use_ssl</code></td><td>desc</td><td><code>False</code></td></tr>
+    <tr><td><code>rabbit_userid</code></td><td>desc</td><td><code>guest</code></td></tr>
+    <tr><td><code>rabbit_password</code></td><td>desc</td><td><code>guest</code></td></tr>
+    <tr><td><code>rabbit_virtual_host</code></td><td>desc</td><td><code>/</code></td></tr>
   </tbody>
 </table>
 
@@ -80,7 +85,9 @@
 <table>
   <thead><th>Option</th><th>Description</th><th>Default</th></thead>
   <tbody>
-    <tr><td><code>xxxxx</code></td><td>desc</td><td><code>False</code></td></tr>
+    <tr><td><code>syslog_udp_port</code></td><td>desc</td><td><code>514</code></td></tr>
+    <tr><td><code>syslog_tcp_port</code></td><td>desc</td><td><code>514</code></td></tr>
+    <tr><td><code>syslog_facility</code></td><td>desc</td><td><code>local7</code></td></tr>
   </tbody>
 </table>
 
