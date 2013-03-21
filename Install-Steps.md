@@ -9,8 +9,9 @@ $ sudo yum install gcc python-devel
 ## RedHat & CentOS
 
 ```bash
-$ git clone git://github.com/guardian/alerta.git
-$ yum install python-setuptools
+$ git clone https://github.com/guardian/alerta.git
+$ sudo yum -y install python-argparse
+$ sudo yum -y install python-setuptools
 $ sudo python setup.py install
 $ yum install python-pip
 $ http_proxy=proxy:3128 sudo /usr/bin/pip-python install -r requirements.txt
