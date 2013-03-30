@@ -59,7 +59,8 @@ Alerts received and sent by Alerta conform to a common alert format. All compone
     <tr><td><code>previousSeverity</code></td><td>the previous severity of the same event for this resource.<br> if no event or correlatedEvent exists in the database for this resource then it will be <code>UNKNOWN</code></td></tr>
     <tr><td><code>receiveTime</code></td><td>UTC date and time the alert was received by the Alerta server daemon</td></tr>
     <tr><td><code>repeat</code></td><td>if duplicateCount is 0 or the alert status has changed then repeat is False, otherwise it is True</td></tr>
-    <tr><td><code>status</code></td><td>one of <code>open</code>, <code>ack</code>, <code>closed</code>, <code>expired</code></td></tr>
+    <tr><td><code>status</code></td><td>one of <code>open</code>, <code>ack</code>, <code>closed</code>, or <code>expired</code></td></tr>
+    <tr><td><code>trendIndication</code></td><td>based on <code>severity</code> and <code>previousSeverity</code> will be one of <code>moreSevere</code>, <code>lessSevere</code> or <code>noChange</code></td></tr>
   </tbody>
 </table>
 
