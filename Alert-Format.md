@@ -41,7 +41,7 @@ Alerts received and sent by Alerta conform to a common alert format. All compone
     <tr><td><code>text</code></td><td>free text</td><td>No</td></tr>
     <tr><td><code>thresholdInfo</code></td><td>threshold rule that triggered the alert</td><td>Yes</td></tr>
     <tr><td><code>timeout</code></td><td>number of seconds before alert is deleted from database</td><td>Yes</td></tr>
-    <tr><td><code>type</code></td><td>alert type eg. snmptrapAlert, syslogAlert, internalAlert</td><td>No</td></tr>
+    <tr><td><code>type</code></td><td>alert type eg. snmptrapAlert, syslogAlert, gangliaAlert</td><td>No</td></tr>
     <tr><td><code>value</code></td><td>event value eg. 100%, Down, PingFail, 55ms, ORA-1664</td><td>No</td></tr>
   </tbody>
 </table>
