@@ -25,9 +25,13 @@ Alerts received and sent by Alerta conform to a common alert format. All compone
     <tr><td><code>MAJOR</code></td><td>2</td></tr>
     <tr><td><code>MINOR</code></td><td>3</td></tr>
     <tr><td><code>WARNING</code></td><td>4</td></tr>
+    <tr><td><code>INDETERMINATE</code></td><td>5</td></tr>
+    <tr><td><code>CLEARED</code></td><td>5</td></tr>
     <tr><td><code>NORMAL</code></td><td>5</td></tr>
     <tr><td><code>INFORM</code></td><td>6</td></tr>
     <tr><td><code>DEBUG</code></td><td>7</td></tr>
+    <tr><td><code>AUTH</code></td><td>8</td></tr>
+    <tr><td><code>UNKNOWN</code></td><td>9</td></tr>
   </tbody>
 </table></td><td>No</td></tr>
     <tr><td><code>severityCode</code></td><td>severity mapping value from 1-7 based on RFC 5674 (Ref [1])</td><td>No</td></tr>
