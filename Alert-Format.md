@@ -12,7 +12,7 @@ Alerts received and sent by Alerta conform to a common alert format. All compone
     <tr><td><code>createTime</code></td><td>UTC date and time the alert was generated in <a href='http://en.wikipedia.org/wiki/ISO_8601'>ISO 8601</a> format</td><td>No</td></tr>
     <tr><td><code>environment</td><td>list of effected environments, used to namespace the defined resource</td><td>No</td></tr>
     <tr><td><code>event</td><td>event name eg. NodeDown, QUEUE:LENGTH:EXCEEDED, AppStatus</td><td>No</td></tr>
-    <tr><td><code>graphs</td><td>list of URLs to relevant graphs</td><td>Yes</td></tr>
+    <tr><td><code>graphUrls</td><td>list of URLs to relevant graphs</td><td>Yes</td></tr>
     <tr><td><code>group</td><td>event group</td><td>No</td></tr>
     <tr><td><code>moreInfo</td><td>a URL to a run book, wiki or ticketing system</td><td>Yes</td></tr>
     <tr><td><code>origin</td><td>name of monitoring component that generated the alert</td><td>No</td></tr>
@@ -59,6 +59,7 @@ Alerts received and sent by Alerta conform to a common alert format. All compone
     <tr><td><code>previousSeverity</code></td><td>the previous severity of the same event for this resource.<br> if no event or correlatedEvent exists in the database for this resource then it will be <code>UNKNOWN</code></td></tr>
     <tr><td><code>receiveTime</code></td><td>UTC date and time the alert was received by the Alerta server daemon</td></tr>
     <tr><td><code>repeat</code></td><td>if duplicateCount is 0 or the alert status has changed then repeat is False, otherwise it is True</td></tr>
+    <tr><td><code>status</code></td><td>one of `open`, `ack`, `closed`, `expired`</td></tr>
   </tbody>
 </table>
 
