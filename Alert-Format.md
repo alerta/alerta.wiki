@@ -16,6 +16,7 @@ Alerts received and sent by Alerta conform to a common alert format. All compone
     <tr><td><code>group</td><td>event group</td><td>No</td></tr>
     <tr><td><code>moreInfo</td><td>a URL to a run book, wiki or ticketing system</td><td>Yes</td></tr>
     <tr><td><code>origin</td><td>name of monitoring component that generated the alert</td><td>No</td></tr>
+    <tr><td><code>rawData</code></td><td>unprocessed data eg. full syslog message or SNMP trap</td><td>Yes</td></tr>
     <tr><td><code>resource</code></td><td>the resource under alarm, deliberately not host-centric</td><td>No</td></tr>
     <tr><td><code>service</code></td><td>list of effected services</td><td>No</td></tr>
     <tr><td><code>severity</code></td><td>one of Critical, Major, Minor, Warning, Normal, Inform, Debug<br><table>
