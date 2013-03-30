@@ -36,7 +36,7 @@ Alerts received and sent by Alerta conform to a common alert format. All compone
 </table></td><td>No</td></tr>
     <tr><td><code>severityCode</code></td><td>severity mapping value from 1-7 based on RFC 5674 (Ref [1])</td><td>No</td></tr>
     <tr><td><code>summary</code></td><td>shortened text suitable for a pager, email subject or SMS message</td><td>No</td></tr>
-    <tr><td><code>tags</code></td><td>list of tags in any format eg. london, location=london, datacentre:location=london</td><td>Yes</td></tr>
+    <tr><td><code>tags</code></td><td>list of tags in any format eg. "aTag", "aDouble:Tag", "a:Triple=Tag"</td><td>Yes</td></tr>
     <tr><td><code>text</code></td><td>free text</td><td>No</td></tr>
     <tr><td><code>thresholdInfo</code></td><td>threshold rule that triggered the alert</td><td>Yes</td></tr>
     <tr><td><code>timeout</code></td><td>number of seconds before alert is deleted from database</td><td>Yes</td></tr>
