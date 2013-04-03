@@ -19,7 +19,7 @@ Alerts received and sent by Alerta conform to a common alert format. All compone
     <tr><td><code>rawData</code></td><td>unprocessed data eg. full syslog message or SNMP trap</td><td>Yes</td></tr>
     <tr><td><code>resource</code></td><td>the resource under alarm, deliberately not host-centric</td><td>No</td></tr>
     <tr><td><code>service</code></td><td>list of effected services</td><td>No</td></tr>
-    <tr><td><code>severity</code></td><td>one of Critical, Major, Minor, Warning, Normal, Inform, Debug<br><table>
+    <tr><td><code>severity</code></td><td>one of Critical, Major, Minor, Warning, Normal, Inform, Debug     See RFC 5674 (Ref [1])<br><table>
   <thead><th>Severity</th><th>Severity Code</th></thead>
   <tbody>
     <tr><td><code>CRITICAL</code></td><td>1</td></tr>
@@ -35,7 +35,6 @@ Alerts received and sent by Alerta conform to a common alert format. All compone
     <tr><td><code>UNKNOWN</code></td><td>9</td></tr>
   </tbody>
 </table></td><td>No</td></tr>
-    <tr><td><code>severityCode</code></td><td>severity mapping value from 1-7 based on RFC 5674 (Ref [1])</td><td>No</td></tr>
     <tr><td><code>summary</code></td><td>shortened text suitable for a pager, email subject or SMS message</td><td>No</td></tr>
     <tr><td><code>tags</code></td><td>list of tags in any format eg. "aTag", "aDouble:Tag", "a:Triple=Tag"</td><td>Yes</td></tr>
     <tr><td><code>text</code></td><td>free text</td><td>No</td></tr>
