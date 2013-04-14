@@ -10,6 +10,6 @@ However, a direct acknowledge or resolve in PagerDuty will NOT be reflected back
   <thead><th>Option</th><th>Description</th><th>Default</th></thead>
   <tbody>
     <tr><td><code>pagerduty_endpoint</code></td><td>Incident API Endpoint</td><td><code>https://events.pagerduty.com/generic/2010-04-15/create_event.json</code></td></tr>
-    <tr><td><code>pagerduty_api_key</code></td><td>Incident API Key</td><td><code>7e4e7ce7176a4050bb9419a948ddd28d</code></td></tr>
+    <tr><td><code>pagerduty_api_key</code></td><td>Incident API Key</td><td><code>None</code> eg. <code>7e4e7ce7176a4050bb9419a948ddd28d</code></td></tr>
   </tbody>
 </table>
