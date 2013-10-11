@@ -1,4 +1,3 @@
-
 The Alerta REST API is how the alert console interfaces with the alert database. It can also be used by any system that can make an HTTP request to get a list of alerts, create, modify or delete alerts. The API supports the HTTP methods `GET`, `PUT`, `POST`, and `DELETE` (or `POST` with posted data of `{ _method: delete }`).
 
 **NOTE: Currently there is no authentication. Web server basic authentication can be used if required.**
