@@ -22,6 +22,7 @@ What's Still To Do?
 * fix example code
 * some complex URL queries for Postgres are incomplete
 * complete regression testing eg. lots of vagrant boxes
+* "official" docker image does not support Postgres, yet
 
 FAQ
 ---
