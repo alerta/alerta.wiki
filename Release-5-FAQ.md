@@ -6,6 +6,8 @@ What's new?
 * Major code refactor with flatter structure (beware imports! see next)
 * WSGI import has changed from `from alerta.app import app` to simply `from alerta import app`
 * Plugins import has changed from `from alerta.app import app` to `from alerta.plugins import app`
+* Blackout is now a plugin so it can be disabled and replaced with a custom blackout handler
+* Switched to using wheels for distribution via PyPI See http://pythonwheels.com/
 
 What's not?
 -----------
