@@ -10,7 +10,7 @@ What's new?
 What's not?
 -----------
 * Alerta API should be compliant with version 4 (though some bug fixes in v5 mean it's not perfect)
-* Alerta web UI and `alerta` CLI should work with both Alerta server version 4 and version 5
+* Alerta web UI and `alerta` CLI should work with both Alerta server v4 and v5
 * Alerta API now supports multiple roles for BasicAuth (though not supported in the web UI yet)
 * Alert format: `value` is now always cast to a string.
 
