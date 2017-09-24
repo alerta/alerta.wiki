@@ -10,6 +10,8 @@ What's new?
 * Switched to using wheels for distribution via PyPI See http://pythonwheels.com/
 * Alerta API now supports multiple roles for BasicAuth (though not supported in the web UI yet)
 * Alert format: `value` is now always cast to a string.
+* Added `/management/housekeeping` URL to replace `housekeeping.js` cron job script
+* `DATABASE_URL` connection URI setting replaces every other MongoDB setting with a non-mongo specific variable
 
 What's not?
 -----------
