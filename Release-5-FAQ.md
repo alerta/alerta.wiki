@@ -8,13 +8,13 @@ What's new?
 * Plugins import has changed from `from alerta.app import app` to `from alerta.plugins import app`
 * Blackout is now a plugin so it can be disabled and replaced with a custom blackout handler
 * Switched to using wheels for distribution via PyPI See http://pythonwheels.com/
+* Alerta API now supports multiple roles for BasicAuth (though not supported in the web UI yet)
+* Alert format: `value` is now always cast to a string.
 
 What's not?
 -----------
 * Alerta API should be compliant with version 4 (though some bug fixes in v5 mean it's not perfect)
 * Alerta web UI and `alerta` CLI should work with both Alerta server v4 and v5
-* Alerta API now supports multiple roles for BasicAuth (though not supported in the web UI yet)
-* Alert format: `value` is now always cast to a string.
 
 What's Still To Do?
 -------------------
