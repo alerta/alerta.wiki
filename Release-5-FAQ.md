@@ -19,12 +19,14 @@ What's Still To Do?
 * update documentation
 * fix example code
 * some complex URL queries for Postgres are incomplete
-* regression testing
+* complete regression testing eg. lots of vagrant boxes
 
 FAQ
 ---
-Q. Why?
+**Q. Why?**
+
 A. People have been asking for PostgreSQL support for a long time.
 
-Q. What's next?
+**Q. What's next?**
+
 A. Don't know... websockets?
