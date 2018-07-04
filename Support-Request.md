@@ -5,6 +5,7 @@ Support questions?
 - server version? client version?
 - python version? 2 or 3?
 - deployment method? pypi, docker, heroku, other?
+- operating system and version? linux (ubuntu/debian, redhat/fedora, other), macos, windows
 - mongodb or postgres backend? versions?
 - web ui version? latest master?
 - is auth enabled? basic or oauth2 provider?
