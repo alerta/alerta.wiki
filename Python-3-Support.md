@@ -1,8 +1,14 @@
+## Why Python 3?
+
+Python 2 is end-of-life in a few months.
+
 ## Migration from Python 2
 
 TBC
 
-## Type Annotations
+## Python 3 Changes
+
+### Type hints
 
 [PEP-0484](https://www.python.org/dev/peps/pep-0484/) added type hints to Python. To take advantage of [typing](https://docs.python.org/3/library/typing.html) in Python 3 the following versions are recommended.
 
