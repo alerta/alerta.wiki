@@ -1,10 +1,8 @@
-# Python 3
-
-## Migration from Python 2
+# Migration from Python 2
 
 TBC
 
-## Type Annotations
+# Type Annotations
 
 [PEP-0484](https://www.python.org/dev/peps/pep-0484/) added type hints to Python. To take advantage of [typing](https://docs.python.org/3/library/typing.html) in Python 3 the following versions are recommended.
 
