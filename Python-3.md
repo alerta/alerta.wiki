@@ -1,6 +1,14 @@
 ## Why Python 3?
 
-Python 2 is end-of-life in a few months.
+Python 2 is end-of-life on 1 January 2020. We must transition off Python 2 long before
+that so support for Alerta on Python 2 will end on 31 August 2018.
+
+There are many advantages to a Python 3 only code base, namely:
+
+* simplified code (remove multiple imports, retire `six`)
+* typing of method signatures and variables for static type checking
+* unicode / bytestring / string interop problems should be less
+* fewer deployment combinations to support
 
 ## Migration from Python 2
 
