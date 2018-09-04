@@ -8,11 +8,16 @@ There are many advantages to a Python 3 only code base, namely:
 * simplified code (remove multiple imports, retire `six`)
 * typing of method signatures and variables for static type checking
 * unicode / bytestring / string interop problems should be less
-* fewer deployment combinations to support
+* fewer deployment combinations to test, document and support
 
 ## Migration from Python 2
 
-TBC
+It is strongly recommended not to attempt to do an "in place" upgrade
+of an existing Alerta 5.x (python 2.7) installation to Alert 6.x (python 3).
+
+It is recommended to instead deploy a parallel stack for Alerta 6.x and
+cutover from 5.x to 6.x when ready. Both releases can point to the same
+database at the same time.
 
 ## Python 3 Changes
 
