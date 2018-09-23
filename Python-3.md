@@ -10,27 +10,71 @@ There are many advantages to a Python 3 only code base, namely:
 * unicode / bytestring / string interop problems should be less
 * fewer deployment combinations to test, document and support
 
+Note: Support for variable annotations was not added until version 3.6 in [PEP-0526](https://www.python.org/dev/peps/pep-0526/) so should use type comments for now.
+
+## Python 3 Support
+
+[PEP-0484](https://www.python.org/dev/peps/pep-0484/) added type hints to Python. To take advantage of [typing](https://docs.python.org/3/library/typing.html) in Python 3 the following versions are recommended.
+
+ * Minimum version: 3.5.2 (released 2016-06-27)
+ * Recommended version: 3.6.1 (released 2017-03-21) or higher
+
+Note: Python 3.5 is end-of-life on 13 September, 2020. See https://devguide.python.org/#branchstatus
+
 ## Migration from Python 2
 
 It is strongly recommended not to attempt to do an "in place" upgrade
 of an existing Alerta 5.x (python 2.7) installation to Alert 6.x (python 3).
 
-It is recommended to instead deploy a parallel stack for Alerta 6.x and
-cutover from 5.x to 6.x when ready. Both releases can point to the same
+**It is recommended to instead deploy a parallel stack for Alerta 6.x and
+cutover from 5.x to 6.x when ready.** Both releases can point to the same
 database at the same time.
 
-## Python 3 Changes
+## Examples
 
-### Type hints
+The following examples can be reviewed to help understand the differences
+between a Python 2.7 deployment and a Python 3 deployment.
 
-[PEP-0484](https://www.python.org/dev/peps/pep-0484/) added type hints to Python. To take advantage of [typing](https://docs.python.org/3/library/typing.html) in Python 3 the following versions are recommended.
+ * [Ubuntu 18.04](https://github.com/alerta/vagrant-try-alerta/blob/master/scripts/ubuntu/alerta.sh)
+ * [Centos 7](https://github.com/alerta/vagrant-try-alerta/blob/master/scripts/centos/alerta.sh)
+ * [openSUSE](https://github.com/alerta/vagrant-try-alerta/blob/master/scripts/opensuse/alerta.sh)
+ * [Docker](https://github.com/alerta/docker-alerta/blob/master/Dockerfile)
 
-Minimum version: 3.5.2 (released 2016-06-27)
-Recommended version: 3.6.1 (released 2017-03-21) or higher
+Typically, most OS releases still do not include Python 3 by default so it must be installed first.
+To avoid potential conflicts with existing Python 2.7 installations it is recommended to create a
+Python 3 virtual environment (using the built-in `venv` in Python 3) and install Alerta into that.
 
-What is to be typed?
+This means the WSGI configuration needs to point to the virtual environment.
 
-* functions using type annotations
-* variables using type comments
+For Apache, this can be achieved using the new [`python-home`](https://modwsgi.readthedocs.io/en/develop/user-guides/virtual-environments.html) option added to `WSGIDaemonProcess` directive.
 
-variable annotations not added until version 3.6 in [PEP-0526](https://www.python.org/dev/peps/pep-0526/) so should use comments for now
+**Apache Example**
+
+In the example below, the `VENV_ROOT` environment variable points to the Python 3 virtual environment. eg. `/opt/alerta`.
+
+```
+Listen 8080
+<VirtualHost *:8080>
+  ServerName localhost
+  WSGIDaemonProcess alerta processes=5 threads=5 python-home=${VENV_ROOT}
+  WSGIProcessGroup alerta
+  WSGIScriptAlias / /srv/www/wsgi.py
+  WSGIPassAuthorization On
+</VirtualHost>
+```
+
+For uWSGI, to use a Python virtual environment call the `uwsgi` runtime that is installed in the `bin` subdirectory.
+ 
+**uWSGI Example**
+
+In the example below, the `uwsgi` runtime in the `/opt/alert` virtual environment is executed by either a `systemd`/`initd` script (see Ubuntu) or something like `supervisord` (see Docker).
+
+```
+/opt/alerta/bin/uwsgi --ini /etc/uwsgi.ini
+```
+
+## References
+
+https://modwsgi.readthedocs.io/en/develop/user-guides/virtual-environments.html
+https://www.python.org/dev/peps/pep-3333/#environ-variables
+https://www.digitalocean.com/community/tutorials/how-to-serve-flask-applications-with-uwsgi-and-nginx-on-ubuntu-16-04
