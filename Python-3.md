@@ -19,7 +19,7 @@ Note: Support for variable annotations was not added until version 3.6 in [PEP-0
  * Minimum version: 3.5.2 (released 2016-06-27)
  * Recommended version: 3.6.1 (released 2017-03-21) or higher
 
-Note: Python 3.5 is end-of-life on 13 September, 2020. See https://devguide.python.org/#branchstatus
+Note: Python 3.5 is end-of-life on 13 September, 2020.
 
 ## Migration from Python 2
 
@@ -50,20 +50,20 @@ For Apache, this can be achieved using the new [`python-home`](https://modwsgi.r
 
 **Apache Example**
 
-In the example below, the `VENV_ROOT` environment variable points to the Python 3 virtual environment. eg. `/opt/alerta`.
+In the example below, the `python-home` option points to the Python 3 virtual environment. eg. `/opt/alerta`.
 
 ```
 Listen 8080
 <VirtualHost *:8080>
   ServerName localhost
-  WSGIDaemonProcess alerta processes=5 threads=5 python-home=${VENV_ROOT}
+  WSGIDaemonProcess alerta processes=5 threads=5 python-home=/opt/alerta
   WSGIProcessGroup alerta
   WSGIScriptAlias / /srv/www/wsgi.py
   WSGIPassAuthorization On
 </VirtualHost>
 ```
 
-For uWSGI, to use a Python virtual environment call the `uwsgi` runtime that is installed in the `bin` subdirectory.
+For uWSGI, to use a Python virtual environment call the `uwsgi` runtime that is installed in the `bin` subdirectory of that virtual environment.
  
 **uWSGI Example**
 
@@ -75,6 +75,7 @@ In the example below, the `uwsgi` runtime in the `/opt/alert` virtual environmen
 
 ## References
 
-https://modwsgi.readthedocs.io/en/develop/user-guides/virtual-environments.html
-https://www.python.org/dev/peps/pep-3333/#environ-variables
-https://www.digitalocean.com/community/tutorials/how-to-serve-flask-applications-with-uwsgi-and-nginx-on-ubuntu-16-04
+ * Python Release Schedule - https://devguide.python.org/#branchstatus
+ * Apache mod_wsgi: Virtual Environments - https://modwsgi.readthedocs.io/en/develop/user-guides/virtual-environments.html
+ * PEP 3333 -- Python Web Server Gateway Interface v1.0.1 - https://www.python.org/dev/peps/pep-3333/
+ * How To Serve Flask Applications with uWSGI and Nginx on Ubuntu 16.04 - https://www.digitalocean.com/community/tutorials/how-to-serve-flask-applications-with-uwsgi-and-nginx-on-ubuntu-16-04
