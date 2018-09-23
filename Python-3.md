@@ -32,7 +32,7 @@ database at the same time.
 
 ## Examples
 
-The following examples can be reviewed to help understand the differences
+The following examples can be used to help understand the differences
 between a Python 2.7 deployment and a Python 3 deployment.
 
  * [Ubuntu 18.04](https://github.com/alerta/vagrant-try-alerta/blob/master/scripts/ubuntu/alerta.sh)
@@ -41,14 +41,19 @@ between a Python 2.7 deployment and a Python 3 deployment.
  * [Docker](https://github.com/alerta/docker-alerta/blob/master/Dockerfile)
 
 Typically, most OS releases still do not include Python 3 by default so it must be installed first.
+
 To avoid potential conflicts with existing Python 2.7 installations it is recommended to create a
 Python 3 virtual environment (using the built-in `venv` in Python 3) and install Alerta into that.
+Then the WSGI configuration needs to point to the virtual environment. See the following examples
+for how to do this for Apache and uWSGI.
 
-This means the WSGI configuration needs to point to the virtual environment.
-
-For Apache, this can be achieved using the new [`python-home`](https://modwsgi.readthedocs.io/en/develop/user-guides/virtual-environments.html) option added to `WSGIDaemonProcess` directive.
+ * [Apache mod_wsgi](https://github.com/alerta/vagrant-try-alerta/blob/master/scripts/ubuntu/apache.sh)
+ * [Nginx/uWSGI](https://github.com/alerta/vagrant-try-alerta/blob/master/scripts/ubuntu/nginx.sh)
 
 **Apache Example**
+
+For Apache, ensure that the `libapache2-mod-wsgi-py3` "mod_wsgi" package is installed and then the Apache
+configuration should use the new [`python-home`](https://modwsgi.readthedocs.io/en/develop/user-guides/virtual-environments.html) option added to `WSGIDaemonProcess` directive.
 
 In the example below, the `python-home` option points to the Python 3 virtual environment. eg. `/opt/alerta`.
 
@@ -63,11 +68,19 @@ Listen 8080
 </VirtualHost>
 ```
 
-For uWSGI, to use a Python virtual environment call the `uwsgi` runtime that is installed in the `bin` subdirectory of that virtual environment.
- 
 **uWSGI Example**
 
-In the example below, the `uwsgi` runtime in the `/opt/alert` virtual environment is executed by either a `systemd`/`initd` script (see Ubuntu) or something like `supervisord` (see Docker).
+For uWSGI, to use a Python virtual environment ensure you install the `uwsgi` Python package into 
+the Python 3 virtual environment. For example, if the virtual environment is in `/opt/alerta` then
+to install `uwsgi` run:
+
+```
+$ /opt/alerta/bin/pip install uwsgi
+```
+
+The `uwsgi` runtime that is installed in the `bin` subdirectory of that virtual environment is used to in
+any "init" script. In the example below, the `uwsgi` runtime in the `/opt/alert` virtual environment is
+executed by either a `systemd`/`initd` script (see Ubuntu) or something like `supervisord` (see Docker).
 
 ```
 /opt/alerta/bin/uwsgi --ini /etc/uwsgi.ini
