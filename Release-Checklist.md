@@ -22,9 +22,10 @@ https://github.com/alerta/angular-alerta-webui/releases
 3. deploy to Heroku public API
 4. deploy to AWS S3
 
-# Documentation
+## Documentation
 1. Release notes in each github repo
 2. release notes on docs.alerta.io
 3. update docs.alerta.io
 4. mention new release on Gitter
+5. update alerta.io landing page
 
