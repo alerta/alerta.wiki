@@ -29,3 +29,14 @@ https://github.com/alerta/angular-alerta-webui/releases
 4. mention new release on Gitter
 5. update alerta.io landing page
 
+## Help
+
+To tag a release run:
+```
+$ git tag -a v6.3.1 -m v6.3.1
+$ git push --tags
+```
+or use the `make` shortcut:
+```
+$ make tag
+```
