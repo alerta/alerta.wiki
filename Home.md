@@ -1,1 +1,1 @@
-See [docs.alerta.io](http://docs.alerta.io/) web site for documentation.
+See [docs.alerta.io](https://docs.alerta.io/) web site for documentation.
