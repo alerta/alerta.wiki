@@ -33,7 +33,7 @@ https://github.com/alerta/angular-alerta-webui/releases
 
 To tag a release run:
 ```
-$ git tag -a v6.3.1 -m v6.3.1
+$ git tag -a v6.3.1 -m 'version 6.3.1'
 $ git push --tags
 ```
 or use the `make` shortcut:
