@@ -13,7 +13,7 @@ https://github.com/alerta/alerta/releases
 https://github.com/alerta/alerta/python-alerta-client
 9. deploy to Heroku public API
 10. bump docker-alerta repo VERSION file
-11. trigger docker build for new VERSION https://hub.docker.com/r/alerta/alerta-web/~/settings/automated-builds/
+11. trigger docker build for new VERSION https://cloud.docker.com/u/alerta/repository/docker/alerta/alerta-web
 
 ## Release steps for web UI
 1. git tag alerta web release
