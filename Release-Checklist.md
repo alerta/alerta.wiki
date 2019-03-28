@@ -11,9 +11,6 @@
 8. cut github release
 https://github.com/alerta/alerta/releases
 https://github.com/alerta/alerta/python-alerta-client
-9. deploy to Heroku public API
-10. bump docker-alerta repo VERSION file
-11. trigger docker build for new VERSION https://cloud.docker.com/u/alerta/repository/docker/alerta/alerta-web
 
 ## Release steps for web UI
 1. git tag alerta web release
@@ -21,6 +18,12 @@ https://github.com/alerta/alerta/python-alerta-client
 https://github.com/alerta/angular-alerta-webui/releases
 3. deploy to Heroku public API
 4. deploy to AWS S3
+
+# Release steps for deployments
+1. deploy to Heroku public API
+2. bump docker-alerta repo VERSION file
+https://github.com/alerta/docker-alerta/releases
+3. trigger docker build for new VERSION https://cloud.docker.com/u/alerta/repository/docker/alerta/alerta-web
 
 ## Documentation
 1. Release notes in each github repo
