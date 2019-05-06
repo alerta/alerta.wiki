@@ -1,23 +1,29 @@
 # Release Checklist
 
 ## Release steps for API and CLI
-1. pylint / mypy
-2. clean
-3. run tests
+1. make pylint && make mypy
+2. make clean
+3. make test
 4. bump VERSION and version.py
 5. git commit to master
 6. git tag alerta release
-7. push to pypi
+git tag -a vX.Y.Z -m 'version X.Y.Z'
+7. push to pypi (make upload)
 8. cut github release
 https://github.com/alerta/alerta/releases
 https://github.com/alerta/alerta/python-alerta-client
 
 ## Release steps for web UI
-1. git tag alerta web release
+1. git tag alerta webui release
 2. cut github release
-https://github.com/alerta/angular-alerta-webui/releases
+https://github.com/alerta/alerta-webui/releases
 3. deploy to Heroku public API
 4. deploy to AWS S3
+5. check auto-deploy to https://beta.alerta.io
+
+## Release steps for Docker
+1. bump VERSION
+2. git commit, tag and push
 
 # Release steps for deployments
 1. deploy to Heroku public API
