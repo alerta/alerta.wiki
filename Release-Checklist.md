@@ -14,12 +14,15 @@ https://github.com/alerta/alerta/releases
 https://github.com/alerta/alerta/python-alerta-client
 
 ## Release steps for web UI
-1. git tag alerta webui release
-2. cut github release
+1. bump version in `package.json` and `package-lock.json`
+2. git add and commit
+3. git tag alerta webui release
+4. git push --follow-tags
+(wait for build artifact to be uploaded)
+5. cut github release
 https://github.com/alerta/alerta-webui/releases
-3. deploy to Heroku public API
-4. deploy to AWS S3
-5. check auto-deploy to https://beta.alerta.io
+6. check auto-deploy to https://beta.alerta.io
+7. deploy to heroku https://alerta.herokuapp.com
 
 ## Release steps for Docker
 1. bump VERSION
