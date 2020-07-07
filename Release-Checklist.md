@@ -8,8 +8,10 @@
 5. git commit to master
 6. git tag alerta release
 git tag -a vX.Y.Z -m 'version X.Y.Z'
-7. push to pypi (make upload)
-8. cut github release
+7. make build
+8. push to pypi (make upload)
+9. git push --follow-tags
+10. cut github release
 https://github.com/alerta/alerta/releases
 https://github.com/alerta/alerta/python-alerta-client
 
