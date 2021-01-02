@@ -4,6 +4,8 @@
 1. make pylint && make mypy
 2. make clean
 3. make test
+4. update CHANGELOG
+cz ch --incremental --unreleased-version vX.Y.Z
 4. bump VERSION and version.py
 5. git commit to master
 6. git tag alerta release
