@@ -1,6 +1,6 @@
 # Release Checklist
 
-## Release steps for API and CLI
+## Release steps for API...
 
 1. update CHANGELOG run...
 
@@ -13,10 +13,10 @@ $ cz ch --incremental --unreleased-version vX.Y.Z
 3. git commit to master
 
 ```
-$ git commit -m 'Release X.Y.Z'
+$ git commit -m 'Bump version A.B.C -> X.Y.Z'
 ```
 
-4. git tag alerta release and push
+4. tag commit with "vX.Y.Z" and push to upload to PyPI
 
 ```
 $ git tag -a vX.Y.Z -m 'version X.Y.Z'
@@ -30,6 +30,9 @@ https://alerta-api.fly.dev/management/status
 6. cut github release
 
 https://github.com/alerta/alerta/releases
+
+## Release steps for API...
+
 https://github.com/alerta/alerta/python-alerta-client
 
 ## Release steps for web UI
