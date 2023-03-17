@@ -1,19 +1,30 @@
 # Release Checklist
 
 ## Release steps for API and CLI
-1. make pylint && make mypy
-2. make clean
-3. make test
-4. update CHANGELOG
-cz ch --incremental --unreleased-version vX.Y.Z
-4. bump VERSION and version.py
-5. git commit to master
-6. git tag alerta release
+
+1. update CHANGELOG run...
+
+```
+$ cz ch --incremental --unreleased-version vX.Y.Z
+```
+
+2. bump `VERSION` and `alerta/version.py` files
+
+3. git commit to master
+
+```
+$ git commit -m 'Release X.Y.Z'
+```
+
+4. git tag alerta release and push
+
+```
 git tag -a vX.Y.Z -m 'version X.Y.Z'
-7. make build
-8. push to pypi (make upload)
-9. git push --follow-tags
-10. cut github release
+git push --follow-tags
+```
+
+5. cut github release
+
 https://github.com/alerta/alerta/releases
 https://github.com/alerta/alerta/python-alerta-client
 
