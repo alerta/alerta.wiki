@@ -19,19 +19,27 @@ $ git commit -m 'Release X.Y.Z'
 4. git tag alerta release and push
 
 ```
-git tag -a vX.Y.Z -m 'version X.Y.Z'
-git push --follow-tags
+$ git tag -a vX.Y.Z -m 'version X.Y.Z'
+$ git push --follow-tags
 ```
 
-5. cut github release
+5. Verify auto-deploy to fly.io
+
+https://alerta-api.fly.dev/management/status
+
+6. cut github release
 
 https://github.com/alerta/alerta/releases
 https://github.com/alerta/alerta/python-alerta-client
 
 ## Release steps for web UI
+
 1. bump version in `package.json` and `package-lock.json`
+
 2. git add and commit
+
 3. git tag alerta webui release
+
 4. git push --follow-tags
 (wait for build artifact to be uploaded)
 5. cut github release
