@@ -14,26 +14,55 @@ $ cz ch --incremental --unreleased-version vX.Y.Z
 
 ```
 $ git commit -m 'Bump version A.B.C -> X.Y.Z'
+$ git push
 ```
 
-4. tag commit with "vX.Y.Z" and push to upload to PyPI
+4. Check all tests pass
+
+5. tag commit with "vX.Y.Z" and push to trigger upload to PyPI
 
 ```
 $ git tag -a vX.Y.Z -m 'version X.Y.Z'
 $ git push --follow-tags
 ```
 
-5. Verify auto-deploy to fly.io
+6. Verify auto-deploy to fly.io
 
 https://alerta-api.fly.dev/management/status
 
-6. cut github release
+7. cut github release
 
 https://github.com/alerta/alerta/releases
 
-## Release steps for API...
+## Release steps for CLI...
 
-https://github.com/alerta/alerta/python-alerta-client
+1. update CHANGELOG run...
+
+```
+$ cz ch --incremental --unreleased-version vX.Y.Z
+```
+
+2. bump `VERSION` and `alertaclient/version.py` files
+
+3. git commit to master
+
+```
+$ git commit -m 'Bump version A.B.C -> X.Y.Z'
+$ git push
+```
+
+4. Check all tests pass
+
+5. tag commit with "vX.Y.Z" and push to trigger upload to PyPI
+
+```
+$ git tag -a vX.Y.Z -m 'version X.Y.Z'
+$ git push --follow-tags
+```
+
+6. cut github release
+
+https://github.com/alerta/python-alerta-client/releases
 
 ## Release steps for web UI
 
@@ -51,6 +80,7 @@ https://github.com/alerta/alerta-webui/releases
 7. deploy to heroku https://alerta.herokuapp.com
 
 ## Release steps for Docker
+
 1. bump VERSION
 2. git commit, tag and push
 
